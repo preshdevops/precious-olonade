@@ -5,21 +5,44 @@ export const metadata: Metadata = {
   title: "Precious Oluwasegun Olonade - Product Builder & Computer Scientist",
   description:
     "Computer Scientist and product builder. Designing and engineering software and products that solve real-world problems.",
-  metadataBase: new URL("https://precious-olonade.netlify.app"),
+  metadataBase: new URL("https://www.madebypresh.tech"),
+  alternates: {
+    canonical: "https://www.madebypresh.tech",
+  },
   openGraph: {
     title: "Precious Oluwasegun Olonade - Product Builder & Computer Scientist",
     description:
       "Independent product builder and Computer Scientist. Selected work includes Dabaar, editorial-muse, Curious Bright, Privora, and Makarios.",
-    url: "https://precious-olonade.netlify.app",
+    url: "https://www.madebypresh.tech",
     siteName: "Precious Oluwasegun Olonade",
+    locale: "en_US",
     type: "website",
-    images: ["/me.jpg"],
+    images: [
+      {
+        url: "/me.jpg",
+        width: 800,
+        height: 800,
+        alt: "Precious Oluwasegun Olonade",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Precious Oluwasegun Olonade - Product Builder",
+    title: "Precious Oluwasegun Olonade - Product Builder & Computer Scientist",
     description:
       "Computer Scientist building products that solve real-world problems. Build with intention. Ship with purpose.",
+    images: ["/me.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
   icons: {
     icon: "/favicon.ico",
@@ -33,29 +56,131 @@ export default function RootLayout({
 }) {
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: "Precious Oluwasegun Olonade",
-    url: "https://precious-olonade.netlify.app",
-    jobTitle: "Product Builder & Computer Scientist",
-    alumniOf: {
-      "@type": "CollegeOrUniversity",
-      name: "Osun State University",
-    },
-    sameAs: [
-      "https://github.com/preshdevops",
-      "https://www.linkedin.com/in/precious-olonade/",
-      "https://preciouswrites.vercel.app",
-    ],
-    knowsAbout: [
-      "Product Development",
-      "Software Engineering",
-      "Computer Science",
-      "React",
-      "Next.js",
-      "Django",
-      "PostgreSQL",
-      "Kotlin",
-      "Rust",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://www.madebypresh.tech/#person",
+        name: "Precious Oluwasegun Olonade",
+        alternateName: ["Presh", "Precious Olonade"],
+        url: "https://www.madebypresh.tech",
+        image: "https://www.madebypresh.tech/me.jpg",
+        jobTitle: "Product Builder & Computer Scientist",
+        description:
+          "Computer Scientist and product builder. Designing and engineering software and products that solve real-world problems.",
+        alumniOf: {
+          "@type": "CollegeOrUniversity",
+          name: "Osun State University",
+        },
+        sameAs: [
+          "https://github.com/preshdevops",
+          "https://www.linkedin.com/in/precious-olonade/",
+          "https://preciouswrites.vercel.app",
+        ],
+        knowsAbout: [
+          "Product Development",
+          "Software Engineering",
+          "Computer Science",
+          "Rust",
+          "React",
+          "Next.js",
+          "Django",
+          "PostgreSQL",
+          "Kotlin",
+          "Jetpack Compose",
+          "Web Crypto API",
+          "Privacy-Preserving Systems",
+        ],
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.madebypresh.tech/#website",
+        url: "https://www.madebypresh.tech",
+        name: "Precious Oluwasegun Olonade",
+        description:
+          "Personal portfolio and product showcase of Precious Oluwasegun Olonade, featuring Dabaar, editorial-muse, Curious Bright, Privora, and Makarios.",
+        publisher: {
+          "@id": "https://www.madebypresh.tech/#person",
+        },
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://www.madebypresh.tech/#profilepage",
+        url: "https://www.madebypresh.tech",
+        name: "Precious Oluwasegun Olonade - Portfolio & Products",
+        mainEntity: {
+          "@id": "https://www.madebypresh.tech/#person",
+        },
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://www.madebypresh.tech/#projects",
+        name: "Things I've Built",
+        description:
+          "Selected software products and engineering projects by Precious Oluwasegun Olonade.",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            item: {
+              "@type": "SoftwareApplication",
+              name: "Dabaar",
+              description:
+                "Desktop app built with Rust and React that turns long videos into short-form clips.",
+              applicationCategory: "MultimediaApplication",
+              operatingSystem: "Desktop",
+              url: "https://github.com/preshdevops/dabar",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            item: {
+              "@type": "SoftwareApplication",
+              name: "editorial-muse",
+              description: "Minimal editorial letter website.",
+              applicationCategory: "WebApplication",
+              operatingSystem: "Web",
+              url: "https://editorial-muse.pxxl.click",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            item: {
+              "@type": "CreativeWork",
+              name: "Curious Bright",
+              description: "Digital platform collaboration. Frontend developer.",
+              url: "https://www.madebypresh.tech#work",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 4,
+            item: {
+              "@type": "SoftwareApplication",
+              name: "Privora",
+              description:
+                "Privacy tool for keeping personal files secure with client-side encryption.",
+              applicationCategory: "SecurityApplication",
+              operatingSystem: "Web",
+              url: "https://www.madebypresh.tech#work",
+            },
+          },
+          {
+            "@type": "ListItem",
+            position: 5,
+            item: {
+              "@type": "SoftwareApplication",
+              name: "Makarios",
+              description:
+                "Android mobile application for daily affirmations and personal growth.",
+              applicationCategory: "LifestyleApplication",
+              operatingSystem: "Android",
+              url: "https://www.madebypresh.tech#work",
+            },
+          },
+        ],
+      },
     ],
   };
 

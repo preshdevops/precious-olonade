@@ -1,0 +1,58 @@
+# Precious Oluwasegun Olonade - Full Portfolio & Product Details
+
+> Complete background, product case studies, and engineering details for Precious Oluwasegun Olonade.
+
+- Website: https://www.madebypresh.tech
+- GitHub: https://github.com/preshdevops
+- LinkedIn: https://www.linkedin.com/in/precious-olonade/
+- External Writing: https://preciouswrites.vercel.app
+
+---
+
+## 1. Biography & Background
+Precious Oluwasegun Olonade is a Computer Science graduate from Osun State University, Nigeria. He works as an independent product builder, combining strong engineering foundations with an eye for product discovery, user problems, and purposeful software. His work spans desktop applications, web platforms, native mobile development, and backend services.
+
+---
+
+## 2. Selected Work & Products
+
+### 1. Dabaar
+- Type: Desktop Application
+- Status: Actively Built
+- Repository: https://github.com/preshdevops/dabar
+- Technologies: Rust, React
+- Description: A dedicated desktop application designed for video creators and content teams to convert and repurpose long-form videos into concise, engaging short-form clips.
+
+### 2. editorial-muse
+- Type: Letter Website / Web Platform
+- Status: Shipped
+- Live URL: https://editorial-muse.pxxl.click
+- Repository: https://github.com/preshdevops/editorial-muse
+- Technologies: HTML, CSS, JavaScript
+- Description: A minimalist, beautifully typeset digital letter experience that reimagines personal and long-form written communication on the modern web.
+
+### 3. Curious Bright
+- Type: Web Platform Collaboration
+- Role: Frontend Developer
+- Status: Completed
+- Description: Collaborative digital platform project where Precious handled frontend engineering, responsive interface implementation, and state interactions.
+
+### 4. Privora
+- Type: Privacy & Security Tool
+- Status: Shipped v1.0 (Final-Year Computer Science Thesis)
+- Technologies: React, Django, PostgreSQL, Web Crypto API, AES-GCM
+- Description: A secure personal file vault prioritizing user privacy. Implements client-side encryption using the Web Crypto API (AES-GCM) so sensitive files are encrypted locally before transmission and storage.
+
+### 5. Makarios
+- Type: Native Android Mobile Application
+- Status: In Active Build
+- Technologies: Kotlin, Jetpack Compose, Room Database, Clean Architecture
+- Description: A modern Android application focused on daily affirmations, mindfulness, and personal growth, structured with Jetpack Compose and local reactive persistence.
+
+---
+
+## 3. Core Interests
+- Product Building: Figuring out what to build and turning ideas into usable products.
+- Software: Building across web, mobile, and backend systems.
+- Privacy: Interested in giving people more control over their data.
+- Tech for Development: Exploring how technology can solve tangible problems in communities.

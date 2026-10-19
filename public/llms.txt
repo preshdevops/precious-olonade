@@ -1,0 +1,26 @@
+# Precious Oluwasegun Olonade
+
+> Computer Scientist and independent product builder from Nigeria. Designing and engineering software and digital products that solve real-world problems.
+
+- Canonical URL: https://www.madebypresh.tech
+- GitHub: https://github.com/preshdevops
+- LinkedIn: https://www.linkedin.com/in/precious-olonade/
+- Blog / Writing: https://preciouswrites.vercel.app
+
+## Core Identity & Positioning
+Precious Oluwasegun Olonade is a Computer Science graduate from Osun State University, Nigeria. He is a product builder who approaches software by asking what should be built, why it should exist, and how technology can make it genuinely useful.
+
+## Featured Products & Things Built
+
+- [Dabaar](https://github.com/preshdevops/dabar): Desktop application built with Rust and React that repurposes long videos into short-form clips.
+- [editorial-muse](https://editorial-muse.pxxl.click): Minimalist digital letter website built with clean HTML/CSS. (Source: https://github.com/preshdevops/editorial-muse).
+- [Curious Bright](https://www.madebypresh.tech#work): Digital platform collaboration; Precious engineered the frontend.
+- [Privora](https://www.madebypresh.tech#work): Personal file security tool utilizing client-side encryption (React, Django, PostgreSQL, Web Crypto API, AES-GCM). Shipped v1.0.
+- [Makarios](https://www.madebypresh.tech#work): Android mobile application for daily affirmations and personal growth (Kotlin, Jetpack Compose, Room).
+
+## Focus Areas & Technical Expertise
+- Product Building: Figuring out what to build and turning ideas into usable products.
+- Software Systems: Building across web, mobile, and backend systems.
+- Privacy & Security: Building tools that give people control over their data.
+- Tech for Development: Leveraging software to solve real problems in communities.
+- Primary Tech Stack: Rust, React, Next.js, Kotlin, Jetpack Compose, Django, PostgreSQL, TypeScript, Web Crypto API.
