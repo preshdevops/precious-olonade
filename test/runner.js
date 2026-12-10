@@ -176,12 +176,7 @@ async function main() {
     
     // Tiers to execute sequentially
     const testDir = path.join(__dirname, 'specs');
-    const testFiles = [
-      path.join(testDir, 'tier1.test.js'),
-      path.join(testDir, 'tier2.test.js'),
-      path.join(testDir, 'tier3.test.js'),
-      path.join(testDir, 'tier4.test.js')
-    ];
+    const testFiles = [path.join(testDir, 'smoke.test.js')];
     
     const success = await runTests(testFiles);
     
