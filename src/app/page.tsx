@@ -1,23 +1,24 @@
-import StudioHeader from "@/components/StudioHeader";
-import HeroMonograph from "@/components/HeroMonograph";
-import SelectedWork from "@/components/SelectedWork";
-import StudioAbout from "@/components/StudioAbout";
-import NowRadar from "@/components/NowRadar";
-import StudioColophon from "@/components/StudioColophon";
+import About from "@/components/About";
+import Contact from "@/components/Contact";
+import Dock from "@/components/Dock";
+import Hero from "@/components/Hero";
+import StatusBar from "@/components/StatusBar";
+import Work from "@/components/Work";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#0B0C0E] text-[#F4F4F6] selection:bg-white selection:text-black">
-      <StudioHeader />
-
-      <main id="main-content" className="w-full relative z-10">
-        <HeroMonograph />
-        <SelectedWork />
-        <StudioAbout />
-        <NowRadar />
+    <div className="md:pb-52">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-ink focus:px-4 focus:py-2 focus:text-white">
+        Skip to content
+      </a>
+      <main id="main-content">
+        <Hero />
+        <Work />
+        <About />
+        <Contact />
       </main>
-
-      <StudioColophon />
+      <Dock />
+      <StatusBar />
     </div>
   );
 }

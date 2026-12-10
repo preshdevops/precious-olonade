@@ -29,7 +29,7 @@ Evaluated across modern desktop and mobile browsers by technical and product eva
 - Product Thinking field notes: In-depth essays on privacy over hype, mobile app complexity, non-linear developer journeys, and community technology.
 - Concise biography reflecting Computer Science graduation from Osun State University, TSDI, OSPCN, and technology for development.
 - Live "Now" section capturing active technical and product explorations (Kotlin mobile, Rust systems, Tech4Dev).
-- Restrained, timeless black, off-white, and warm neutral palette; zero neon, zero glowing cards, zero AI-slop visual habits.
+- White, ink and grey interface (see DESIGN.md); colour only on project covers.
 - Strict accessibility, keyboard operability, and fast responsive performance.
 
 ## Brand Commitments
